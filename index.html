@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مترجم الذكاء الاصطناعي</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; background: #0f172a; color: #fff; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        .container { width: 100%; max-width: 500px; background: #1e293b; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+        textarea, select, button { width: 100%; margin-top: 10px; padding: 12px; border-radius: 8px; border: none; font-size: 16px; box-sizing: border-box; }
+        textarea { height: 120px; background: #0f172a; color: #fff; }
+        button { background: #3b82f6; color: white; font-weight: bold; cursor: pointer; }
+        button:hover { background: #2563eb; }
+        .result { margin-top: 15px; background: #0f172a; padding: 12px; border-radius: 8px; min-height: 50px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>مترجم الذكاء الاصطناعي السريع</h2>
+        <textarea id="inputText" placeholder="اكتب النص هنا للترجمة..."></textarea>
+        <button onclick="translateText()">ترجم الآن</button>
+        <div class="result" id="outputText">النتيجة ستظهر هنا...</div>
+    </div>
+    <script>
+        async function translateText() {
+            const text = document.getElementById('inputText').value;
+            const output = document.getElementById('outputText');
+            output.innerText = "جاري الترجمة...";
+            output.innerText = "النص التجريبي: " + text;
+        }
+    </script>
+</body>
+</html>
